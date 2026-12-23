@@ -1,0 +1,20 @@
+name: Реліз
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Архів плагіна
+        run: git archive --format=zip --prefix=section-kit/ -o section-kit.zip HEAD
+      - name: Реліз
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" section-kit.zip --title "$GITHUB_REF_NAME" --generate-notes
