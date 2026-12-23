@@ -162,9 +162,23 @@ function seckit_sync_field_groups() {
 			continue;
 		}
 
+		/*
+		 * Importing saves the group, and saving writes the JSON file back with
+		 * "modified" set to the import time — a diff in git after every sync.
+		 * Put the file back as it was; the database copy is still newer, so
+		 * the group doesn't come back as "sync available".
+		 */
+		$original = (string) file_get_contents( $files[ $key ] ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- local JSON file.
+
 		$json['ID'] = $in_db;
 		acf_import_field_group( $json );
 		$imported[] = $key;
+
+		clearstatcache( true, $files[ $key ] );
+
+		if ( is_writable( $files[ $key ] ) && file_get_contents( $files[ $key ] ) !== $original ) { // phpcs:ignore WordPress.WP.AlternativeFunctions -- local JSON file.
+			file_put_contents( $files[ $key ], $original ); // phpcs:ignore WordPress.WP.AlternativeFunctions -- restoring the file the import just rewrote.
+		}
 	}
 
 	return $imported;

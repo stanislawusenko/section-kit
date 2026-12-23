@@ -35,7 +35,7 @@ add_filter( 'seckit_sections_excluded_post_ids', fn( $ids ) => array_merge( $ids
 `setup.sh` проєкту:
 
 ```sh
-wp plugin install https://github.com/stanislawusenko/section-kit/releases/download/v0.1.1/section-kit.zip --activate
+wp plugin install https://github.com/stanislawusenko/section-kit/releases/download/v0.1.2/section-kit.zip --activate
 ```
 
 Потрібні PHP 8.3+, WordPress 6.5+, Secure Custom Fields або ACF PRO. Без поля плагіна сайт працює: секції не рендеряться, повертається редактор блоків, в адмінці — попередження.

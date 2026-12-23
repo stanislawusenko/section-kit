@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Section Kit
  * Description:       Pages built from sections: the client fills in fields, the theme decides how they look. Also site contacts and Latin page addresses.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Requires at least: 6.5
  * Requires PHP:      8.3
  * Text Domain:       section-kit
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SECKIT_VERSION = '0.1.1';
+const SECKIT_VERSION = '0.1.2';
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/sections.php';
