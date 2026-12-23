@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       Section Kit
- * Description:       Page sections on Secure Custom Fields: a Flexible Content form instead of the block editor, the markup in the theme's sections/<slug>/view.php, escaping helpers, site contacts, read-only field groups outside the local project, Latin slugs.
- * Version:           0.1.0
+ * Description:       Pages built from sections: the client fills in fields, the theme decides how they look. Also site contacts and Latin page addresses.
+ * Version:           0.1.1
  * Requires at least: 6.5
  * Requires PHP:      8.3
  * Text Domain:       section-kit
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SECKIT_VERSION = '0.1.0';
+const SECKIT_VERSION = '0.1.1';
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/sections.php';

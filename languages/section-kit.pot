@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Section Kit 0.1.0\n"
+"Project-Id-Version: Section Kit 0.1.1\n"
 "Report-Msgid-Bugs-To: https://github.com/stanislawusenko/section-kit/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Description of the plugin
 #: section-kit.php
-msgid "Page sections on Secure Custom Fields: a Flexible Content form instead of the block editor, the markup in the theme's sections/<slug>/view.php, escaping helpers, site contacts, read-only field groups outside the local project, Latin slugs."
+msgid "Pages built from sections: the client fills in fields, the theme decides how they look. Also site contacts and Latin page addresses."
 msgstr ""
 
 #: inc/field-groups.php:110

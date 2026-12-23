@@ -35,7 +35,7 @@ add_filter( 'seckit_sections_excluded_post_ids', fn( $ids ) => array_merge( $ids
 `setup.sh` проєкту:
 
 ```sh
-wp plugin install https://github.com/stanislawusenko/section-kit/releases/download/v0.1.0/section-kit.zip --activate
+wp plugin install https://github.com/stanislawusenko/section-kit/releases/download/v0.1.1/section-kit.zip --activate
 ```
 
 Потрібні PHP 8.3+, WordPress 6.5+, Secure Custom Fields або ACF PRO. Без поля плагіна сайт працює: секції не рендеряться, повертається редактор блоків, в адмінці — попередження.
@@ -44,7 +44,7 @@ wp plugin install https://github.com/stanislawusenko/section-kit/releases/downlo
 
 1. Підняти версію в `section-kit.php` (заголовок і `SECKIT_VERSION`).
 2. `git tag v0.1.1 && git push --tags` — GitHub Actions збирає `section-kit.zip` і додає до релізу.
-3. У проєктах поміняти версію в URL у `setup.sh`, на сервері — `wp plugin install <url> --force`.
+3. У проєктах поміняти версію в URL у `scripts/wp-init.sh`, на сервері — `wp plugin install <url> --force`.
 
 ## Переклад
 

@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Section Kit 0.1.0\n"
+"Project-Id-Version: Section Kit 0.1.1\n"
 "Report-Msgid-Bugs-To: https://github.com/stanislawusenko/section-kit/issues\n"
 "POT-Creation-Date: 2026-12-23T09:18:32+00:00\n"
 "PO-Revision-Date: 2026-12-23 12:00+0200\n"
@@ -23,8 +23,8 @@ msgstr "Section Kit"
 
 #. Description of the plugin
 #: section-kit.php
-msgid "Page sections on Secure Custom Fields: a Flexible Content form instead of the block editor, the markup in the theme's sections/<slug>/view.php, escaping helpers, site contacts, read-only field groups outside the local project, Latin slugs."
-msgstr "Секції сторінок на Secure Custom Fields: форма Flexible Content замість редактора блоків, розмітка в sections/<slug>/view.php теми, хелпери екранування, контакти сайту, групи полів лише для читання поза локальним проєктом, латинські slug-и."
+msgid "Pages built from sections: the client fills in fields, the theme decides how they look. Also site contacts and Latin page addresses."
+msgstr "Сторінки із секцій: клієнт заповнює поля, а тема відповідає за вигляд. Також — контакти сайту й латинські адреси сторінок."
 
 #: inc/field-groups.php:110 inc/field-groups.php:137
 msgid "Fields are changed on the local project only; on this site they can only be viewed."
